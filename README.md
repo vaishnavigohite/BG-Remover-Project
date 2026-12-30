@@ -1,12 +1,38 @@
-<<<<<<< HEAD
-# bg-remover-app
-=======
-# React + Vite
+# BG Remover App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About
+BG Remover is a web-based application designed to automatically remove backgrounds from images.
 
-Currently, two official plugins are available:
+## Features
+- Automatic image background removal
+- Simple and user-friendly interface
+- Image processing
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
->>>>>>> master
+## Technologies Used
+- React
+- JavaScript
+- HTML
+- CSS
+- Vite
+
+## Project Structure
+- `src/` - Application source code
+- `public/` - Public assets
+- `package.json` - Project dependencies
+
+## Installation
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Project
+This repository contains the source code and documentation for the BG Remover application.
